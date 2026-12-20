@@ -1,0 +1,11 @@
+[package]
+name = "dta"
+version = "0.1.0"
+edition = "2024"
+description = "Read and write Stata .dta files (113/114/115/117/118/119) in pure Rust"
+license = "MIT"
+keywords = ["stata", "dta", "data", "reader", "writer"]
+categories = ["data-structures", "parser-implementations"]
+exclude = ["ref/", "testdata/"]
+
+[dependencies]
